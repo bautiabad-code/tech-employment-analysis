@@ -91,16 +91,6 @@ Los trabajadores remotos tienen el salario mediano más alto (~$90K USD), mientr
 
 ---
 
-## 🛠️ Tecnologías utilizadas
-
-- **Python 3**
-- **Pandas** — manipulación de datos
-- **Matplotlib & Seaborn** — visualización
-- **Jupyter Notebook** — entorno de análisis
-- **VS Code**
-
----
-
 ## 📁 Estructura del proyecto
 
 ```
