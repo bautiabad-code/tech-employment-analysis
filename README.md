@@ -23,7 +23,7 @@ JavaScript remains the most widely used language globally, followed by HTML/CSS 
 ---
 
 ### Salary by Work Modality
-Remote workers earn the highest median salary (~$90K USD), while in-person workers earn significantly less (~$48K) — nearly half. Hybrid and flexible arrangements fall in between at ~$76K.
+Remote workers earn the highest median salary (around $90K USD), while in-person workers earn significantly less (around $48K) — nearly half. Hybrid and flexible arrangements fall in between at ~$76K.
 
 ![Salary by Work Modality](images/salary_by_remote_work.png)
 
@@ -85,7 +85,7 @@ JavaScript sigue siendo el lenguaje más utilizado a nivel global, seguido por H
 ---
 
 ### Salario por modalidad de trabajo
-Los trabajadores remotos tienen el salario mediano más alto (~$90K USD), mientras que los presenciales ganan significativamente menos (~$48K) — casi la mitad. Los esquemas híbridos y flexibles se ubican en el medio (~$76K).
+Los trabajadores remotos tienen el salario mediano más alto (~$90K USD), mientras que los presenciales ganan significativamente menos (al rededor de $48K) — casi la mitad. Los esquemas híbridos y flexibles se ubican en el medio (al rededor de $76K).
 
 ![Salario por Modalidad](images/salary_by_remote_work.png)
 
